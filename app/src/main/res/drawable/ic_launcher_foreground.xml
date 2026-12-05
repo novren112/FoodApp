@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- leaf -->
+    <path
+        android:fillColor="#78AD34"
+        android:pathData="M58,27C60,18 67,14 75,14C74,22 67,27 58,27Z"
+        android:strokeColor="#41661C"
+        android:strokeWidth="1" />
+    <!-- body -->
+    <path
+        android:fillColor="#5D8F26"
+        android:pathData="M54,24C67,24 77,35 77,51C77,67 70,80 60,85C57,87 51,87 48,85C38,80 31,67 31,51C31,35 41,24 54,24Z"
+        android:strokeColor="#2B4815"
+        android:strokeWidth="1.4" />
+    <!-- flesh -->
+    <path
+        android:fillColor="#F7F3D2"
+        android:pathData="M54,31C64,31 71,40 71,52C71,65 65,75 58,79C56,80 52,80 50,79C43,75 37,65 37,52C37,40 44,31 54,31Z" />
+    <!-- pit -->
+    <path
+        android:fillColor="#7A3D1C"
+        android:pathData="M54,60C60,60 64,65 64,70C64,76 60,80 54,80C48,80 44,76 44,70C44,65 48,60 54,60Z" />
+    <path
+        android:fillColor="#A9622F"
+        android:fillAlpha="0.55"
+        android:pathData="M50,65C52,64 54,65 54,67C54,69 52,70 50,69C49,68 49,66 50,65Z" />
+    <!-- face -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,48Q47,44 50,48"
+        android:strokeColor="#2A3A20"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M58,48Q61,44 64,48"
+        android:strokeColor="#2A3A20"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,55Q54,59 58,55"
+        android:strokeColor="#4A2C18"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round" />
+    <!-- headphones -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,53C37,36 44,27 54,27C64,27 71,36 70,53"
+        android:strokeColor="#B7A0EC"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#8C6FD6"
+        android:pathData="M35,45h5a2,2 0 0 1 2,2v12a2,2 0 0 1 -2,2h-5a2,2 0 0 1 -2,-2v-12a2,2 0 0 1 2,-2z"
+        android:strokeColor="#6E53B8"
+        android:strokeWidth="1" />
+    <path
+        android:fillColor="#8C6FD6"
+        android:pathData="M68,45h5a2,2 0 0 1 2,2v12a2,2 0 0 1 -2,2h-5a2,2 0 0 1 -2,-2v-12a2,2 0 0 1 2,-2z"
+        android:strokeColor="#6E53B8"
+        android:strokeWidth="1" />
+</vector>
